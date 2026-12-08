@@ -8,7 +8,6 @@ A beginner-friendly calculator developed using C programming.
 - Subtraction
 - Multiplication
 - Division
-- Modulus
 - Power calculation
 - Division by zero handling
 
